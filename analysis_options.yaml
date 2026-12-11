@@ -1,0 +1,13 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Flutter 3.47+ moved Material/Cupertino to separate packages and marks the old
+    # imports as deprecated. They still work, and keep the app building on older Flutter.
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - test/screens_golden_test.dart
+    - web/**
